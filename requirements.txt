@@ -26,7 +26,7 @@ gigachain-core==0.0.7
 gigachat==0.1.8
 gigaserve==0.0.27
 gitdb==4.0.11
-GitPython==3.1.40
+GitPython==3.1.58
 grpcio==1.59.3
 grpcio-tools==1.59.3
 h11==0.14.0
